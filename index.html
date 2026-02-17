@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopHub - Premium E-Commerce Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">ShopHub</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="cart-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Premium Quality Products for Professionals</h1>
+            <p>Experience excellence with our curated collection of high-performance technology and professional-grade equipment. Trusted by industry leaders worldwide.</p>
+            <button class="cta-button" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">Explore Catalog</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" alt="Featured tech products" class="hero-img">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Premium Product Collection</h2>
+            <p class="section-subtitle">Professional-grade equipment selected for superior performance and reliability</p>
+            <div class="price-tiers">
+                <div class="tier">
+                    <span class="tier-label">Budget</span>
+                    <span class="tier-range">$50 - $100</span>
+                </div>
+                <div class="tier">
+                    <span class="tier-label">Standard</span>
+                    <span class="tier-range">$100 - $200</span>
+                </div>
+                <div class="tier">
+                    <span class="tier-label">Premium</span>
+                    <span class="tier-range">$200 - $400</span>
+                </div>
+                <div class="tier">
+                    <span class="tier-label">Professional</span>
+                    <span class="tier-range">$400+</span>
+                </div>
+            </div>
+            <div class="products-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=250&fit=crop" alt="Premium Wireless Headphones" class="product-img">
+                        <span class="badge">-20%</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-tier">Premium</span>
+                        <h3>Premium Wireless Headphones</h3>
+                        <p class="description">Professional-grade audio system with advanced noise cancellation and extended battery performance</p>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="reviews">(128 reviews)</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="original-price">$199.99</span>
+                            <span class="price">$159.99</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Premium Wireless Headphones', 159.99)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=250&fit=crop" alt="Smart Watch Pro" class="product-img">
+                        <span class="badge">-15%</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-tier">Professional</span>
+                        <h3>Smart Watch Pro</h3>
+                        <p class="description">Enterprise-level health and fitness tracking with integrated GPS and biometric sensors</p>
+                        <div class="rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="reviews">(95 reviews)</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="original-price">$299.99</span>
+                            <span class="price">$254.99</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Smart Watch Pro', 254.99)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1611532736579-6b16e2b50449?w=300&h=250&fit=crop" alt="4K Webcam Ultra" class="product-img">
+                        <span class="badge">New</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-tier">Professional</span>
+                        <h3>4K Webcam Ultra</h3>
+                        <p class="description">Broadcasting-quality 4K video system with professional-grade optics and auto-focus</p>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="reviews">(76 reviews)</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="original-price">$149.99</span>
+                            <span class="price">$129.99</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('4K Webcam Ultra', 129.99)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=300&h=250&fit=crop" alt="Portable Charger Max" class="product-img">
+                        <span class="badge">-25%</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-tier">Standard</span>
+                        <h3>Portable Charger Max</h3>
+                        <p class="description">High-capacity energy solution with rapid charging technology and multiple device support</p>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="reviews">(203 reviews)</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="original-price">$79.99</span>
+                            <span class="price">$59.99</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Portable Charger Max', 59.99)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1587829191301-26ec3eaf03e1?w=300&h=250&fit=crop" alt="Mechanical Keyboard RGB" class="product-img">
+                        <span class="badge">-10%</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-tier">Premium</span>
+                        <h3>Mechanical Keyboard RGB</h3>
+                        <p class="description">High-performance mechanical input device with customizable switches and precision key response</p>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="reviews">(187 reviews)</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="original-price">$179.99</span>
+                            <span class="price">$161.99</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('Mechanical Keyboard RGB', 161.99)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1625948515291-69613efd103f?w=300&h=250&fit=crop" alt="USB-C Hub Pro" class="product-img">
+                        <span class="badge">Hot Deal</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-tier">Standard</span>
+                        <h3>USB-C Hub Pro</h3>
+                        <p class="description">Multi-port connectivity solution featuring high-speed data transfer and versatile port configuration
+                        <div class="rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="reviews">(112 reviews)</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="original-price">$89.99</span>
+                            <span class="price">$69.99</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart('USB-C Hub Pro', 69.99)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <button class="view-all-btn">View All Products</button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Why Customers Choose ShopHub</h2>
+            <p class="section-subtitle">Experience shopping excellence with our commitment to quality and service</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📦</div>
+                    <h3>Lightning Fast Shipping</h3>
+                    <p>Free shipping on orders over $50. Get your items in just 2-3 business days with real-time tracking.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>100% Secure Checkout</h3>
+                    <p>Bank-level SSL encryption protects all your personal and payment information with zero data breaches.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">↩️</div>
+                    <h3>Hassle-Free Returns</h3>
+                    <p>Not satisfied? Return any item within 30 days for a full refund, no questions asked.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>Award-Winning Support</h3>
+                    <p>Our expert team is available 24/7 via chat, email, or phone to help resolve any issues instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Join Our Exclusive Community</h2>
+            <p>Be the first to know about new arrivals, special deals, and insider tips. Plus get an instant 10% discount on your first order!</p>
+            <form class="newsletter-form" onsubmit="handleNewsletterSignup(event)">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="cta-button">Subscribe Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch With Us</h2>
+            <p class="section-subtitle">Have questions? We'd love to hear from you. Our team responds within 24 hours.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><strong>📧 Email:</strong> support@shophub.com</p>
+                    <p><strong>📞 Phone:</strong> 1-800-SHOPHUB (1-800-746-7482)</p>
+                    <p><strong>📍 Address:</strong> 123 Commerce Street, Business City, BC 12345</p>
+                    <p style="margin-top: 1rem;"><strong>Hours:</strong> Monday - Friday, 9AM - 9PM EST</p>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="handleContactForm(event)">
+                    <input type="text" placeholder="Your Full Name" required>
+                    <input type="email" placeholder="Your Email Address" required>
+                    <textarea placeholder="Tell us how we can help..." rows="5" required></textarea>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Policies</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-icons">
+                        <span>💳 Visa</span>
+                        <span>💳 Mastercard</span>
+                        <span>💳 PayPal</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ShopHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
